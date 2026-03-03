@@ -1,0 +1,14 @@
+# Override configuration
+app:
+  version: 2.0.0
+  settings:
+    debug: true
+    max_connections: 100
+
+database:
+  host: prod-db.example.com
+  port: 3306
+
+features:
+  - caching
+  - monitoring
